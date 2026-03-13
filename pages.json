@@ -1,0 +1,45 @@
+{
+	"pages": [
+		{
+			"path": "pages/warehouse/list",
+			"style": { "navigationBarTitleText": "仓库列表" }
+		},
+		{
+			"path": "pages/login/login",
+			"style": { "navigationBarTitleText": "登录" }
+		},
+		{
+			"path": "pages/profile/index",
+			"style": { "navigationBarTitleText": "个人中心" }
+		},
+		{
+			"path": "pages/log/list",
+			"style": { "navigationBarTitleText": "操作日志" }
+		}
+	],
+	"subPackages": [
+		{
+			"root": "subpackages/warehouse",
+			"pages": [
+				{ "path": "create", "style": { "navigationBarTitleText": "创建仓库" } },
+				{ "path": "edit", "style": { "navigationBarTitleText": "编辑仓库" } }
+			]
+		},
+		{
+			"root": "subpackages/item",
+			"pages": [
+				{ "path": "list", "style": { "navigationBarTitleText": "物品列表" } },
+				{ "path": "detail", "style": { "navigationBarTitleText": "物品详情" } },
+				{ "path": "in", "style": { "navigationBarTitleText": "存入物品" } },
+				{ "path": "out", "style": { "navigationBarTitleText": "取出物品" } }
+			]
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "仓库管理",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

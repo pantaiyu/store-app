@@ -1,0 +1,8 @@
+{
+  "name": "store-app",
+  "version": "1.0.0",
+  "description": "仓库管理前端",
+  "dependencies": {
+    "pinia": "^2.1.7"
+  }
+}
